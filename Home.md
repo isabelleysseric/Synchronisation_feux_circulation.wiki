@@ -116,9 +116,7 @@ Fichier: *README.txt*<br/>
 <br/>
 
 
-<p align='justify'>Pour plus d'informations sur les feux de circulation, visitez le site web de [Wikipedia](https://fr.wikipedia.org/wiki/Feu_de_circulation) ou bien celui de [Ontario](https://www.ontario.ca/fr/document/guide-officiel-de-lautomobiliste/feux-de-circulation).</p><br/>
-
-
+<p align='justify'>Pour plus d'informations sur les feux de circulation, visitez le site web de <a href="https://fr.wikipedia.org/wiki/Feu_de_circulation" target="_blank">Wikipedia</a> ou bien celui de <a href="https://www.ontario.ca/fr/document/guide-officiel-de-lautomobiliste/feux-de-circulation" target="_blank">Ontario</a>.</p><br/>
 
 
 
