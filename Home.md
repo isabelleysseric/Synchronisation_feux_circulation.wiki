@@ -96,21 +96,27 @@ Plus en détails, le programme offre à l’utilisateur de :
 ## RESSOURCES, DOCUMENTATION:
 
 **Livrable 1** : Conception à partir de la spécification FSP 
-Fichier: *Livrable1Equipe33.docx*  
+Fichier: *Livrable1Equipe33.docx*<br/>
 
-Vous y trouverez les principaux événements, actions et interactions, les entités passives, l'environnement interactif d'affichage et la structure des classes pour chacune des intersections et pour les deux synchronisées.
+<p align='justify'>Vous y trouverez les principaux événements, actions et interactions, les entités passives, l'environnement interactif d'affichage et la structure des classes pour chacune des intersections et pour les deux synchronisées.</p><br/>
+<br/>
+
 
 **Livrable 2** : Implémentation de la spécification FSP en Java 
-Dossier : *JAVA/TrafficManager*  
+Dossier : *JAVA/TrafficManager*<br/>
 
-Vous y trouverez le fichier *Main.java* qui est le programme principal, *ExecutionParameters.java* et les sept dossiers *car*, *controller*, *intersection*, *light*, *road*, *runnable* et *view*.
+<p align='justify'>Vous y trouverez le fichier *Main.java* qui est le programme principal, *ExecutionParameters.java* et les sept dossiers *car*, *controller*, *intersection*, *light*, *road*, *runnable* et *view*.</p><br/>
+<br/>
+
 
 **Livrable 3** : Fichier README présentation, instructions du programme 
-Fichier: *README.txt*  
+Fichier: *README.txt*<br/>
 
-Vous y trouverez les informations nécessaires pour bien utiliser le programme avec sa DESCRIPTION, sa MISE EN PLACE, son UTILISATION et RESSOURCES, DOCUMENTATION pour compléter l'information. Le tout accompagné de ses AUTEURS et l'ÉTAT DU PROJET pour connaître la version du programme.
+<p align='justify'>Vous y trouverez les informations nécessaires pour bien utiliser le programme avec sa DESCRIPTION, sa MISE EN PLACE, son UTILISATION et RESSOURCES, DOCUMENTATION pour compléter l'information. Le tout accompagné de ses AUTEURS et l'ÉTAT DU PROJET pour connaître la version du programme.</p><br/>
+<br/>
 
-Pour plus d'informations sur les feux de circulation, visitez le site web de [Wikipedia](https://fr.wikipedia.org/wiki/Feu_de_circulation) ou bien celui de [Ontario](https://www.ontario.ca/fr/document/guide-officiel-de-lautomobiliste/feux-de-circulation).
+
+<p align='justify'>Pour plus d'informations sur les feux de circulation, visitez le site web de [Wikipedia](https://fr.wikipedia.org/wiki/Feu_de_circulation) ou bien celui de [Ontario](https://www.ontario.ca/fr/document/guide-officiel-de-lautomobiliste/feux-de-circulation).</p><br/>
 
 
 
