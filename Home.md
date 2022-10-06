@@ -2,11 +2,13 @@
 ## Programmation Java de la Spécification en FSP : Synchronisation de feux de circulation
 <br/>
 
+<p align='center'>
 [Isabelle Eysseric](https://github.com/isabelleysseric) (GitHub)
 &nbsp; • &nbsp;[Elida MELO](https://github.com/ElidaGMelo) (GitHub)
 &nbsp; • &nbsp;[Slim BEN YAHIA](https://github.com/sbenyahia) (GitHub)<br/>
 [Synchronisation_feux_circulation](https://github.com/isabelleysseric/Synchronisation_feux_circulation) (GitHub)
-&nbsp; • &nbsp;[Synchronisation_feux_circulation](https://github.com/isabelleysseric/Synchronisation_feux_circulation/wiki) (Wiki)
+&nbsp; • &nbsp;[Synchronisation_feux_circulation](https://github.com/isabelleysseric/Synchronisation_feux_circulation/wiki) (Wiki)<br/>
+</p>
 <br/>
 <br/>
 
