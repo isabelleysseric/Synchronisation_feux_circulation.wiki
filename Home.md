@@ -13,15 +13,6 @@
 <br/>
 <br/>
 
-[Isabelle Eysseric](https://github.com/isabelleysseric) (GitHub)
-&nbsp; • &nbsp;[Elida MELO](https://github.com/ElidaGMelo) (GitHub)
-&nbsp; • &nbsp;[Slim BEN YAHIA](https://github.com/sbenyahia) (GitHub)<br/>
-[Synchronisation_feux_circulation](https://github.com/isabelleysseric/Synchronisation_feux_circulation) (GitHub)
-&nbsp; • &nbsp;[Synchronisation_feux_circulation](https://github.com/isabelleysseric/Synchronisation_feux_circulation/wiki) (Wiki)<br/>
-</p>
-<br/>
-<br/>
-
 
 **Auteurs**: *Isabelle Eysseric, Elida MELO, Ermine WANKPO et Slim BEN YAHIA*.
 <br/>
