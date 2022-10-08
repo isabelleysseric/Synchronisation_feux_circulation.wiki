@@ -1,6 +1,6 @@
 **Wiki**
 
 * [Home](https://github.com/isabelleysseric/Synchronisation_feux_circulation/wiki)
-    * [Introduction](https://github.com/isabelleysseric/Synchronisation_feux_circulation/wiki#introduction)
-    * [Conclusion](https://github.com/isabelleysseric/Synchronisation_feux_circulation/wiki#conclusion)
-    * [References](https://github.com/isabelleysseric/Synchronisation_feux_circulation/wiki#references)
+    * [Description](https://github.com/isabelleysseric/Synchronisation_feux_circulation/wiki#description)
+    * [Mise en place](https://github.com/isabelleysseric/Synchronisation_feux_circulation/wiki#mise-en-place)
+    * [Utilisation](https://github.com/isabelleysseric/Synchronisation_feux_circulation/wiki#utilisation)
