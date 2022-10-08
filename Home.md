@@ -2,11 +2,6 @@
 ## Programmation Java de la Spécification en FSP : Synchronisation de feux de circulation
 <br/>
 
-**Auteurs**: *Isabelle Eysseric, Elida MELO, Ermine WANKPO et Slim BEN YAHIA*.
-<br/>
-<br/>
-
-
 <p align='center'>
   <a href="https://github.com/isabelleysseric">Isabelle Eysseric</a> (GitHub)
   &nbsp; • &nbsp;<a href="https://github.com/ElidaGMelo">Elida MELO</a> (GitHub)
@@ -17,6 +12,10 @@
   &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelle-eysseric/">isabelle-eysseric</a> (LinkedIn)<br/>
 </p>
 <br/>
+<br/>
+<br/>
+
+**Auteurs**: *Isabelle Eysseric, Elida MELO, Ermine WANKPO et Slim BEN YAHIA*.
 <br/>
 <br/>
 
