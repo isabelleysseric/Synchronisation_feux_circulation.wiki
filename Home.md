@@ -20,7 +20,7 @@
 <br/>
 
 
-## DESCRIPTION:
+## DESCRIPTION
 
 Ce système contrôle les lumières soit:
 •	d'une intersection en T, 
@@ -32,7 +32,7 @@ Il permet aux voitures et aux piétons de circuler en toute sécurité.
 <br/>
 
 
-## MISE EN PLACE:
+## MISE EN PLACE
 
 Suivre les étapes:
 
@@ -53,7 +53,7 @@ Suivre les étapes:
 <br/>	 
 
 
-## UTILISATION:
+## UTILISATION
 
 Le programme propose à l’utilisateur de contrôler:
 
